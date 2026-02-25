@@ -3,13 +3,11 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=oddeyedesign&label=Profile%20views&color=0e75b6&style=flat" alt="oddeye" /> </p>
 
-- 🔭 I’m currently working on [Oddeye's Porfolio](www.oddeye.pro)
+- 🔭 I’m currently working on [My Creative Studio](www.oddeyecreatives.com)
 
-- 🌱 I’m currently learning **Web Design**
+- 🌱 I’m currently learning **React**
 
-- 👨‍💻 All of my projects are available at [www.oddeye.pro](www.oddeye.pro)
-
-- 📫 How to reach me **contact@oddeye.pro**
+- 📫 How to reach me **odei@oddeyecreatives.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
